@@ -1,0 +1,13 @@
+.highlight {
+  color: red; /* 讓所有 class 為 highlight 的文字都變紅色 */
+}
+
+h2 {
+  color: #1e00ff; /* 讓所有 class 為 highlight 的文字都變紅色 */
+}
+h3 {
+  color: #bf00ff; /* 讓所有 class 為 highlight 的文字都變紅色 */
+}
+#main-header {
+  background-color: #00ff6e; /* 只有這個唯一的標頭會變藍色背景 */
+}
